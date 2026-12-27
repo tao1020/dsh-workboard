@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workboard",
+    "description": "Add items in the Workboard sidebar. New chats match ticket IDs or titles, ask when unsure, or use @ to choose. Checklists and AI reply excerpts stay on this device; a dot marks new activity. References or lookups share titles or summaries with this chat. No extra model calls. Disabling stops recording and keeps history."
+  }
+}
